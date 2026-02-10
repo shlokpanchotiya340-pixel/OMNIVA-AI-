@@ -1,0 +1,8 @@
+{
+  "name": "OMNIVA AI",
+  "description": "A premium, world-class AI super-agent providing advanced chat, image generation, and creative tools with a luxury animated experience.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
